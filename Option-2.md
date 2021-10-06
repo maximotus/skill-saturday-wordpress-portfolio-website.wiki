@@ -3,7 +3,7 @@
 ## Anleitung
 
 1. Navigiere zum [Webhosting 1000 SE Tarif von netcup für 1,99€ / Monat](https://www.netcup.de/bestellen/produkt.php?produkt=2227).
-2. Klicke auf "In den Warenkorb" (mittig).
+2. Klicke auf "In den Warenkorb" (mittig). ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-2.png)
 3. Klicke auf "Den Warenkorb aufrufen um Ware zu bestellen" (unten rechts).
 4. Überprüfe den Inhalt des Warenkorbs. Dort sollte ein mal "Webhosting 1000 SE" gelistet sein.
 5. Scrolle etwas runter zu dem Menüpunkt "Domain auswählen". Gib dort deine Wunschdomain ein, z.B. `<VORNAME>-<NACHNAME>.de`, `<NACHNAME>-<VORNAME>.de`, `<VORNAME>-<NACHNAME>-<DIENSTLEISTUNG>.de`, `<NACHNAME>.de`, `<NACHNAME>-<DIENSTLEISTUNG>.de`, `<VORNAME>-<NACHNAME>-<JOBBEZEICHNUNG>.de`, `<VORNAME><NACHNAME>.de`, `<NACHNAME><VORNAME>.de` oder `<NICKNAME>.de`. Bestätige anschließend mit dem Button "auswählen >". Komme hierzu bei Fragen gerne auf mich zu!
