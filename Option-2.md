@@ -30,7 +30,7 @@ TODO
 
 ### WordPress Installation
 
-1. Navigiere im CPP zum Menüpunkt "Produkte". ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-1.png)
+1. Navigiere im CPP zum Menüpunkt "Produkte". <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-1.png)
 2. Navigiere bei den Produkten zur Übersicht von deinem Webhosting (sollte das einzige Element in den Ergebnissen sein), dort zu den "Plesk Panel-Links" und klicke auf den Button "Anwendungen". Nun sollte sich ein neuer Tab mit dem Control Panel für dein Webhosting öffnen. ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-2.png)
 3. Navigiere im dortigen linken Menü zum Menüpunkt "WordPress". Klicke dort auf den Button "WordPress installieren". ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-3.png)
 4. Nun müssen die Installationsoptionen ausgewählt werden.
