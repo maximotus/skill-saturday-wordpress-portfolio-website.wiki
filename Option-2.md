@@ -30,19 +30,19 @@ TODO
 
 ### WordPress Installation
 
-1. Navigiere im CPP zum Menüpunkt "Produkte".
-2. Navigiere bei den Produkten zur Übersicht von deinem Webhosting (sollte das einzige Element in den Ergebnissen sein), dort zu den "Plesk Panel-Links" und klicke auf den Button "Anwendungen". Nun sollte sich ein neuer Tab mit dem Control Panel für dein Webhosting öffnen.
-3. Navigiere im dortigen linken Menü zum Menüpunkt "WordPress". Klicke dort auf den Button "WordPress installieren".
+1. Navigiere im CPP zum Menüpunkt "Produkte". ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-1.png)
+2. Navigiere bei den Produkten zur Übersicht von deinem Webhosting (sollte das einzige Element in den Ergebnissen sein), dort zu den "Plesk Panel-Links" und klicke auf den Button "Anwendungen". Nun sollte sich ein neuer Tab mit dem Control Panel für dein Webhosting öffnen. ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-2.png)
+3. Navigiere im dortigen linken Menü zum Menüpunkt "WordPress". Klicke dort auf den Button "WordPress installieren". ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-3.png)
 4. Nun müssen die Installationsoptionen ausgewählt werden.
-    1. Für den Installationspfad wähle deine erstellte Domain aus. Lasse das Feld für den Installationspfad leer, damit die Website auch direkt unter deiner Domain erreichbar sein wird.
-    2. Wähle einen geeigneten Titel für deine Website aus (z.B. `Portfolio von Max Mustermann`). Diesen kannst du später auch noch ändern.
-    3. Plugin-/Theme-Paket benötigst du nicht. Du kannst dir später eh alle Plugins & Themes herunterladen, die du haben möchtest.
-    4. Wähle deine bevorzugte Installationssprache.
-    5. Wähle die aktuelle Version von WordPress (5.8.1).
-    6. Vergib deiner WordPress-Installation einen Benutzernamen und ein Passwort (und schreibe dir diese selbstverständlich irgendwo auf).
-    7. Notiere dir alle automatisch generierten Daten der Datenbank (Datenbankname, Präfix der Datenbanktabelle, Datenbankbenutzername, Passwort des Datenbanknutzers).
-    8. Übernimm die Einstellungen für automatische Updates so, wie sie dir vorgeschlagen werden.
-    9. Klicke auf "Installieren".
+    1. Für den Installationspfad wähle deine erstellte Domain aus. Lasse das Feld für den Installationspfad leer, damit die Website auch direkt unter deiner Domain erreichbar sein wird. <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-4-1.png)
+    2. Wähle einen geeigneten Titel für deine Website aus (z.B. `Portfolio von Max Mustermann`). Diesen kannst du später auch noch ändern. <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-4-2.png)
+    3. Plugin-/Theme-Paket benötigst du nicht. Du kannst dir später eh alle Plugins & Themes herunterladen, die du haben möchtest. <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-4-3.png)
+    4. Wähle deine bevorzugte Installationssprache. <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-4-4.png)
+    5. Wähle die aktuelle Version von WordPress (5.8.1). <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-4-5.png)
+    6. Vergib deiner WordPress-Installation einen Benutzernamen und ein Passwort (und schreibe dir diese selbstverständlich irgendwo auf). <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-4-6.png)
+    7. Notiere dir alle automatisch generierten Daten der Datenbank (Datenbankname, Präfix der Datenbanktabelle, Datenbankbenutzername, Passwort des Datenbanknutzers). <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-4-7.png)
+    8. Übernimm die Einstellungen für automatische Updates so, wie sie dir vorgeschlagen werden. <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-4-8.png)
+    9. Klicke auf "Installieren". <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-4-9.png)
 5. Unten rechts in der Ecke kannst du den Installationsfortschritt beobachten.
 6. Nach abgeschlossener Installation siehst du deine WordPress-Installation im Hintergrund und es öffnet sich ein Popup. Dort einfach auf "Nein danke" drücken.
 7. Nun kannst du im Browser deine erstellte Domain eingeben und landest auf der initialen (unbearbeiteten) WordPress-Seite. Wow! Jetzt musst du eigentlich nur noch kreativ sein und deine Website gestalten! **Die erste Lernrunde ist jetzt abgeschlossen und du kannst dir ein paar Snacks & Drinks gönnen oder anderen helfen, die Probleme haben!**
