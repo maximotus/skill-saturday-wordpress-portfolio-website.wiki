@@ -30,4 +30,5 @@ TODO
 
 ### WordPress Installation
 
-1. 
+1. Navigiere im CPP zum Menüpunkt "Produkte".
+2. Navigiere bei den Produkten zur Übersicht von deinem Webhosting (sollte das einzige Element in den Ergebnissen sein), dort zu den "Plesk Panel-Links" und klicke auf den Button "Anwendungen".
