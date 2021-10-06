@@ -50,7 +50,7 @@ TODO
 
 ### SSL-Zertifikat / HTTPS
 
-1. Navigiere im Control Panel Webhosting zu WordPress und dort unter "Status" zu SSL/TLS. Klicke dort auf "Kein Zertifikat".
-2. Es öffnet sich ein Info-Fenster, wo du als nächstes auf SSL/TLS-Zertifikat abrufen drücken musst.
-3. Es öffnet sich eine neue Seite, wo die Installationsoptionen ausgewählt werden können. Gib deine E-Mail Adresse ein und setze den Haken bei "Für die Domain und jeden ausgewählten Alias die "www"-Subdomain einschließen. Bestätige mit dem Button "Installieren" und warte anschließend einen Moment, bis die Installation abgeschlossen ist.
-4. Nach abgeschlossener Installation siehst du eine grüne Bestätigung. Nun sollte beim Aufrufen deiner Website oben links im Browser auch das Schloss zu sehen sein, was dir symbolisiert, dass deine Website nun mit einem SSL-Zertifikat verschlüsselt ist.
+1. Navigiere im Control Panel Webhosting zu WordPress und dort unter "Status" zu SSL/TLS. Klicke dort auf "Kein Zertifikat". <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-ssl-1.png)
+2. Es öffnet sich ein Info-Fenster, wo du als nächstes auf SSL/TLS-Zertifikat abrufen drücken musst. <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-ssl-2.png)
+3. Es öffnet sich eine neue Seite, wo die Installationsoptionen ausgewählt werden können. Gib deine E-Mail Adresse ein und setze den Haken bei "Für die Domain und jeden ausgewählten Alias die "www"-Subdomain einschließen. Bestätige mit dem Button "Installieren" und warte anschließend einen Moment, bis die Installation abgeschlossen ist. <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-ssl-3.png)
+4. Nach abgeschlossener Installation siehst du eine grüne Bestätigung. Nun sollte beim Aufrufen deiner Website oben links im Browser auch das Schloss zu sehen sein, was dir symbolisiert, dass deine Website nun mit einem SSL-Zertifikat verschlüsselt ist. <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-ssl-4.png)
