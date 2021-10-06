@@ -1,8 +1,12 @@
 # Option 2
 
-## Domain & Webhosting
+## Übersicht
 
-### Anleitung
+TODO
+
+## Anleitungen
+
+### Domain & Webhosting
 
 1. Navigiere zum [Webhosting 1000 SE Tarif von netcup für 1,99€ / Monat](https://www.netcup.de/bestellen/produkt.php?produkt=2227).
 2. Klicke auf "In den Warenkorb" (mittig). ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-2.png)
@@ -24,6 +28,4 @@
 16. Nun kannst du, sofern noch Zeit übrig ist, das CPP etwas auskundschaften.
 17. **Die erste Lernrunde ist jetzt abgeschlossen und du kannst dir ein paar Snacks & Drinks gönnen oder anderen helfen, die Probleme haben!** In den nächsten Minuten bis Stunden solltest du außerdem noch eine E-Mail mit der Bestätigung von der erfolgreichen Domainregistrierung sowie eine E-Mail mit der Bestätigung der Verknüpfung von der Domain mit dem Webhosting erhalten.
 
-## WordPress Installation
-
-### Anleitung
+### WordPress Installation
