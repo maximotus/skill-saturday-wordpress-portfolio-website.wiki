@@ -1,6 +1,8 @@
 # Option 2
 
-## Anleitung
+## Domain & Webhosting
+
+### Anleitung
 
 1. Navigiere zum [Webhosting 1000 SE Tarif von netcup für 1,99€ / Monat](https://www.netcup.de/bestellen/produkt.php?produkt=2227).
 2. Klicke auf "In den Warenkorb" (mittig). ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-2.png)
@@ -21,3 +23,7 @@
 15. Zahlungsmethode auswählen. Unter [Zahlungsmöglichkeiten im netcup-Wiki](https://www.netcup-wiki.de/wiki/Zahlungsmoeglichkeiten) findest du die drei Möglichkeiten, um in Zukunft deine Rechnungen (eine pro Monat a 1,99€) zu begleichen. Am komfortabelsten ist die Erteilung eines SEPA-Lastschriftmandates oder die Bezahlung der jeweiligen Rechnung per PayPal. Alternativ kannst du auch nach jeder Rechnung das Geld manuell überweisen (würde ich allerdings nicht empfehlen, ist unnötiger Aufwand).
 16. Nun kannst du, sofern noch Zeit übrig ist, das CPP etwas auskundschaften.
 17. **Die erste Lernrunde ist jetzt abgeschlossen und du kannst dir ein paar Snacks & Drinks gönnen oder anderen helfen, die Probleme haben!** In den nächsten Minuten bis Stunden solltest du außerdem noch eine E-Mail mit der Bestätigung von der erfolgreichen Domainregistrierung sowie eine E-Mail mit der Bestätigung der Verknüpfung von der Domain mit dem Webhosting erhalten.
+
+## WordPress Installation
+
+### Anleitung
