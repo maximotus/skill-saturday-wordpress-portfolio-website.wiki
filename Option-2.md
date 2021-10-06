@@ -31,4 +31,14 @@ TODO
 ### WordPress Installation
 
 1. Navigiere im CPP zum Menüpunkt "Produkte".
-2. Navigiere bei den Produkten zur Übersicht von deinem Webhosting (sollte das einzige Element in den Ergebnissen sein), dort zu den "Plesk Panel-Links" und klicke auf den Button "Anwendungen".
+2. Navigiere bei den Produkten zur Übersicht von deinem Webhosting (sollte das einzige Element in den Ergebnissen sein), dort zu den "Plesk Panel-Links" und klicke auf den Button "Anwendungen". Nun sollte sich ein neuer Tab mit dem Control Panel für dein Webhosting öffnen.
+3. Navigiere im dortigen linken Menü zum Menüpunkt "WordPress". Klicke dort auf den Button "WordPress installieren".
+4. Nun müssen die Installationsoptionen ausgewählt werden.
+    1. Für den Installationspfad wähle deine erstellte Domain aus. Lasse das Feld für den Installationspfad leer, damit die Website auch direkt unter deiner Domain erreichbar sein wird.
+    2. Wähle einen geeigneten Titel für deine Website aus (z.B. `Portfolio von Max Mustermann`). Diesen kannst du später auch noch ändern.
+    3. Plugin-/Theme-Paket benötigst du nicht. Du kannst dir später eh alle Plugins & Themes herunterladen, die du haben möchtest.
+    4. Wähle deine bevorzugte Installationssprache.
+    5. Wähle die aktuelle Version von WordPress (5.8.1).
+    6. Vergib deiner WordPress-Installation einen Benutzernamen und ein Passwort (und schreibe dir diese selbstverständlich irgendwo auf).
+    7. Notiere dir alle automatisch generierten Daten der Datenbank (Datenbankname, Präfix der Datenbanktabelle, Datenbankbenutzername, Passwort des Datenbanknutzers).
+    8. Übernimm die Einstellungen für automatische Updates so, wie sie dir vorgeschlagen werden.
