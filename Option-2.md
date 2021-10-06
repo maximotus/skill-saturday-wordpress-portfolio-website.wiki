@@ -29,3 +29,5 @@ TODO
 17. **Die erste Lernrunde ist jetzt abgeschlossen und du kannst dir ein paar Snacks & Drinks gönnen oder anderen helfen, die Probleme haben!** In den nächsten Minuten bis Stunden solltest du außerdem noch eine E-Mail mit der Bestätigung von der erfolgreichen Domainregistrierung sowie eine E-Mail mit der Bestätigung der Verknüpfung von der Domain mit dem Webhosting erhalten.
 
 ### WordPress Installation
+
+1. 
