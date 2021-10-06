@@ -10,3 +10,4 @@
 6. Nun gibt es zwei Fälle:
     1. Entweder deine eingegebene Wunschdomain ist noch verfügbar, dann kommst du nach dem Drücken des Buttons "auswählen >" auf eine neue Seite, wo du "Herzlichen Glückwunsch!" lesen kannst. Fahre nun mit Schritt 7 fort.
     2. Oder deine eingegebene Wunschdomain ist bereits im Internet vergeben, dann kommst du nach dem Drücken des Buttons "auswählen >" auf eine neue Seite, wo du "Die von Ihnen gewünschte Domain wurde bereits bei einem anderen Provider registriert." lesen kannst. Nun musst du auf den Button "< Nein, ich möchte eine andere Domain registrieren" drücken und erneut mit Schritt 5 fortfahren (diesmal musst du natürlich eine andere Domain ausprobieren).
+7.
