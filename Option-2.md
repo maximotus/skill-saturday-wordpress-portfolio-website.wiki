@@ -26,7 +26,7 @@ TODO
 14. Zur Sicherheit deiner persönlichen Daten und der Unversehrtheit deiner künftigen Website würde ich dir empfehlen, zum einen das initiale Passwort zu ändern und zum anderen die Zwei-Faktor-Authentifizierung (2FA) zu aktivieren. Navigiere dazu links im Menü zu dem Menüpunkt "Stammdaten" (ganz unten). Dort kannst du dein Passwort ändern und die 2FA einrichten. ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-14.png)
 15. Zahlungsmethode auswählen. Unter [Zahlungsmöglichkeiten im netcup-Wiki](https://www.netcup-wiki.de/wiki/Zahlungsmoeglichkeiten) findest du die drei Möglichkeiten, um in Zukunft deine Rechnungen (eine pro Monat a 1,99€) zu begleichen. Am komfortabelsten ist die Erteilung eines SEPA-Lastschriftmandates oder die Bezahlung der jeweiligen Rechnung per PayPal. Alternativ kannst du auch nach jeder Rechnung das Geld manuell überweisen (würde ich allerdings nicht empfehlen, ist unnötiger Aufwand).
 16. Nun kannst du, sofern noch Zeit übrig ist, das CPP etwas auskundschaften.
-17. **Die erste Lernrunde ist jetzt abgeschlossen und du kannst dir ein paar Snacks & Drinks gönnen oder anderen helfen, die Probleme haben!** In den nächsten Minuten bis Stunden solltest du außerdem noch eine E-Mail mit der Bestätigung von der erfolgreichen Domainregistrierung sowie eine E-Mail mit der Bestätigung der Verknüpfung von der Domain mit dem Webhosting erhalten.
+17. In den nächsten Minuten bis Stunden solltest du außerdem noch eine E-Mail mit der Bestätigung von der erfolgreichen Domainregistrierung sowie eine E-Mail mit der Bestätigung der Verknüpfung von der Domain mit dem Webhosting erhalten.
 
 ### WordPress Installation
 
@@ -42,3 +42,7 @@ TODO
     6. Vergib deiner WordPress-Installation einen Benutzernamen und ein Passwort (und schreibe dir diese selbstverständlich irgendwo auf).
     7. Notiere dir alle automatisch generierten Daten der Datenbank (Datenbankname, Präfix der Datenbanktabelle, Datenbankbenutzername, Passwort des Datenbanknutzers).
     8. Übernimm die Einstellungen für automatische Updates so, wie sie dir vorgeschlagen werden.
+    9. Klicke auf "Installieren".
+5. Unten rechts in der Ecke kannst du den Installationsfortschritt beobachten.
+6. Nach abgeschlossener Installation siehst du deine WordPress-Installation im Hintergrund und es öffnet sich ein Popup. Dort einfach auf "Nein danke" drücken.
+7. Nun kannst du im Browser deine erstellte Domain eingeben und landest auf der initialen (unbearbeiteten) WordPress-Seite. Wow! Jetzt musst du eigentlich nur noch kreativ sein und deine Website gestalten! **Die erste Lernrunde ist jetzt abgeschlossen und du kannst dir ein paar Snacks & Drinks gönnen oder anderen helfen, die Probleme haben!**
