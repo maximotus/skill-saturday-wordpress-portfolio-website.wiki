@@ -9,6 +9,7 @@ Es muss nicht zwingend ein spezielles Portfolio-Template verwendet werden. Es ka
 
 Unter https://wordpress.org/themes/ sind alle kostenlosen Themes zu finden.
 
+Hier noch eine Auswahl an speziell für Portfolio-Websites angedachten Themes:
 * https://wordpress.org/themes/tags/portfolio/
 * https://colorlib.com/wp/themes/
 * https://speckyboy.com/free-wordpress-themes-portfolio/
