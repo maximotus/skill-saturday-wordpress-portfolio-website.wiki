@@ -13,3 +13,5 @@ Hier noch eine Auswahl an speziell für Portfolio-Websites angedachten Themes:
 * https://wordpress.org/themes/tags/portfolio/
 * https://colorlib.com/wp/themes/
 * https://speckyboy.com/free-wordpress-themes-portfolio/
+
+Auch gern einfach mal googlen! Wer sucht, der findet ;) !
