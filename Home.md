@@ -2,5 +2,13 @@ Welcome to the skill-saturday-wordpress-portfolio-website wiki!
 
 # WordPress Themes für Portfolio-Websites
 
-* [https://wordpress.org/themes/tags/portfolio/](https://wordpress.org/themes/tags/portfolio/)
+Themes sind Design-Vorlagen (= Templates), die einem viel Arbeit abnehmen.
+
+Grundsätzlich empfiehlt es sich, in allen Themes einfach mal etwas zu stöbern, um einige Eindrücke der verschiedenen Möglichkeiten zu bekommen!
+Es muss nicht zwingend ein spezielles Portfolio-Template verwendet werden. Es kann auch ein beliebiges anderes Template (z.B. [Brite](https://wordpress.org/themes/brite/)) verwendet werden.
+
+Unter https://wordpress.org/themes/ sind alle kostenlosen Themes zu finden.
+
+* https://wordpress.org/themes/tags/portfolio/
 * https://colorlib.com/wp/themes/
+* https://speckyboy.com/free-wordpress-themes-portfolio/
