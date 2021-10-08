@@ -2,10 +2,10 @@
 
 Eigenschaft | Wert
 --- | ---
-Zusammensetzung | gemeinsamer Vertrag für Webhosting & Domain
-Anzahl Verträge | 1
-Vertragsart | Webhosting (inklusive kostenlose Domain)
-Kosten | 1,99€ / Monat
-Vorteile | viel Kontrolle, gute Preis-Leistung, wenig manuelle Arbeit
-Nachteile | keine volle Kontrolle über den Server
-Empfehlung | Ja
+Zusammensetzung | Kein Vertrag (Website wird nicht im Internet erreichbar sein!)
+Anzahl Verträge | 0
+Vertragsart | keine, lokal auf eigenem Notebook
+Kosten | 0€
+Vorteile | kostenlos
+Nachteile | offline (nur lokal), aufwendige Installation, fehleranfällig
+Empfehlung | Nein
