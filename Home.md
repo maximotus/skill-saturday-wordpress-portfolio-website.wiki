@@ -66,3 +66,4 @@ Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 * [Tidio Live Chat](https://de.wordpress.org/plugins/tidio-live-chat/)
 * [Google Site Kit (Analytics)](https://de.wordpress.org/plugins/google-site-kit/)
 * [Smash Balloon Social Photo Feed](https://de.wordpress.org/plugins/instagram-feed/)
+* [Opt-Out for Google Analytics](https://de.wordpress.org/plugins/google-analytics-opt-out/)
