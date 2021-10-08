@@ -63,3 +63,16 @@ Anweisungen:
     sudo systemctl start php8.0-fpm
     sudo systemctl enable php8.0-fpm
     ```
+4. Konfiguriere PHP 8.0:
+    ```
+    sudo nano /etc/php/8.0/fpm/php.ini
+    
+    file_uploads = On
+    allow_url_fopen = On
+    short_open_tag = On
+    memory_limit = 256M
+    cgi.fix_pathinfo = 0
+    upload_max_filesize = 100M
+    max_execution_time = 360
+    date.timezone = America/Chicago
+    ```
