@@ -76,3 +76,12 @@ Anweisungen:
     max_execution_time = 360
     date.timezone = America/Chicago
     ```
+5. Erstelle die Datenbank(en) für WordPress:
+    ```
+    sudo mysql -u root -p
+    CREATE DATABASE <DATABASE-NAME>;
+    CREATE USER '<USER-NAME>'@'localhost' IDENTIFIED BY '<PASSWORD>';
+    GRANT ALL ON wpdb.* TO '<USER-NAME>'@'localhost' WITH GRANT OPTION;
+    FLUSH PRIVILEGES;
+    EXIT;
+    ```
