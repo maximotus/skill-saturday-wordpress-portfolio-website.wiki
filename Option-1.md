@@ -129,7 +129,7 @@ Anweisungen:
     sudo systemctl restart nginx.service
     ```
 
-# Weitere Quellen
+## Weitere Quellen
 * https://dev.to/on_stash/configure-nginx-to-host-multiple-subdomains-2g0b
 * https://kinsta.com/de/blog/wp-config-php/
 * https://linoxide.com/install-multiple-wordpress-nginx-ubuntu/
