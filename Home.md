@@ -15,3 +15,5 @@ Hier noch eine Auswahl an speziell für Portfolio-Websites angedachten Themes:
 * https://speckyboy.com/free-wordpress-themes-portfolio/
 
 Auch gern einfach mal googlen! Wer sucht, der findet ;) !
+
+**Tipp: Oft wollen gratis Themes Ihre eigene Signatur lizenzbedingt im Footer der Website zeigen. Wenn dich das stört, hast du zwei Möglichkeiten. Erstens, überprüfe vor der Installation, was zu dem Thema in der Theme-Beschreibung und der Lizenz steht. Zweitens, versuche gleich nach der Installation, den Footer anzupassen. Manchmal kann man die Signatur der Theme-Ersteller einfach entfernen.**
