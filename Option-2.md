@@ -2,6 +2,7 @@
 
 ## Übersicht
 
+Eigenschaft | Wert
 --- | ---
 Zusammensetzung | gemeinsamer Vertrag für Webhosting & Domain
 Anzahl Verträge | 1
