@@ -13,6 +13,8 @@ Empfehlung | Nein
 # Aufgesetzte WordPress-Instanzen
 
 Max:
+* http://192.168.178.33:3300/ siehe Passwortmanager
+* http://192.168.178.33:3400/ siehe Passwortmanager
 * http://192.168.178.33:3003/ wpdbuser3
 * http://192.168.178.33:3004/ wpdbuser4
 * http://192.168.178.33:3005/ wpdbuser5
