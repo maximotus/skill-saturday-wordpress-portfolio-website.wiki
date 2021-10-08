@@ -35,6 +35,8 @@ Auch gern einfach mal googlen! Wer sucht, der findet ;) !
 
 Plugins sind das mächtigste Werkzeug in WordPress. Die Grundidee von WordPress basiert auf der Extensibilität der Open Source Software. Im Prinzip kann jeder ein Plugin für WordPress programmieren und dieses unter https://de.wordpress.org/plugins/ veröffentlichen (sofern es nicht gegen die Community-Richtlinien verstößt).
 
+Du hast das große Glück, dass WordPress bereits der etablierte Standard im World Wide Web für die Erstellung von Websites ist. Deswegen musst du für deine Portfolio-Website keine extra Plugins programmieren. Schlichtweg gibt es für jede Funktion, die du für deine Website benötigst, bereits ein Plugin, das irgendein anderer Mensch oder eine andere Organisation für alle bereitstellt. Ziemlich cool, oder?
+
 > WordPress Statistik 2020 (nur die Besten)
 > WordPress ist das weltweit beliebteste Content Management System, das 34% aller Websites im Internet betreibt. Und dazu kommt noch:
 > 
@@ -47,4 +49,3 @@ Plugins sind das mächtigste Werkzeug in WordPress. Die Grundidee von WordPress 
 Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 
 
-Du hast das große Glück, 
