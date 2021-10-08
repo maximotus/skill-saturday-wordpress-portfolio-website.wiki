@@ -73,6 +73,7 @@ Plugin | Funktionalität
 [UpdraftPlus](https://de.wordpress.org/plugins/updraftplus/) | Backups für deine Website (zum Herunterladen oder direkt mit einem Cloud-Speicher wie OneDrive verbinden).
 [SKT Skill Bar](https://de.wordpress.org/plugins/skt-skill-bar/) | Skill Bar (in Prozent) für deine Skills.
 [Timeline Express](https://de.wordpress.org/plugins/timeline-express/) | Timeline, z.B. sinnvoll für deinen Bildungsweg oder deine Projekte.
+[Easy Social Sharing](https://wordpress.org/plugins/easy-social-sharing/#installation) | Social Media Bar für deine Social Links. Vielseitig konfigurierbar.
 
 # Impressum & Datenschutz
 
