@@ -10,7 +10,7 @@ Vorteile | volle Kontrolle, vielseitig nutzbar
 Nachteile | unnötig viel Kontrolle, viel manuelle Arbeit, relativ teuer (bei Deployment in die Cloud)
 Empfehlung | Nein
 
-# Anleitungen
+# Anleitung
 
 Diese Anleitung ist ausschließlich für Ubuntu / Debian (Raspberry OS geht auch!) Systeme.
 
