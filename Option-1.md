@@ -123,3 +123,8 @@ Anweisungen:
     }
     ```
     Durch mehrere solcher Dateien, z.B. `wordpress1.conf`, `wordpress2.conf`, ..., `wordpressN.conf`, können ganz einfach mehrere WordPress Instanzen über verschiedene Ports konfiguriert werden. Dafür muss dann selbstverständlich `root /var/www/wordpress1;` usw. angepasst werden.
+    Jetzt muss noch der Server-Block für Nginx aktiviert werden:
+    ```
+    sudo ln -s /etc/nginx/sites-available/wordpress.conf /etc/nginx/sites-enabled/
+    sudo systemctl restart nginx.service
+    ```
