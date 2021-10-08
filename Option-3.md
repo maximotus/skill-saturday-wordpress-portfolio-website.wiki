@@ -17,4 +17,6 @@ Empfehlung | Nein
 ### WordPress-Stack
 
 WordPress ist eine Software, die verschiedene Programmiersprachen, weitere Frameworks und Programme benutzt, um zu funktionieren. Diese Menge an zusätzlich benötigten Programmen wird WordPress-Stack bezeichnet. Dieser umfasst:
-* 
+* Apache (Web-Server)
+* MySQL (Datenbank)
+* PHP (Open Source Skriptsprache)
