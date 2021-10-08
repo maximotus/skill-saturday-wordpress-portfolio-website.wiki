@@ -20,3 +20,19 @@ Es müssen alle Programme des WordPress-Stacks installiert werden, diese sind:
 * Apache oder Nginx
 * MySQL (hier über MariaDB)
 * PHP 8.0
+
+Anweisungen:
+1. Installiere Nginx:<br/>
+'''
+sudo apt-get purge apache 2
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install nginx
+sudo apt-get install nginx-full
+
+Falls du den Port ändern möchtest:
+sudo nano /etc/nginx/sites-enabled/default
+
+listen 42 default_server;
+listen [::]:42 default_server;
+'''
