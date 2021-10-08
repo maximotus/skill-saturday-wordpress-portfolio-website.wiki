@@ -62,3 +62,4 @@ Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 * [UpdraftPlus](https://de.wordpress.org/plugins/updraftplus/)
 * [Akismet Anti-Spam](https://de.wordpress.org/plugins/akismet/)
 * [Simple CSS](https://de.wordpress.org/plugins/simple-css/)
+* [Yoast SEO](https://de.wordpress.org/plugins/wordpress-seo/)
