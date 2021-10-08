@@ -39,3 +39,4 @@ Diesen lädst du folgendermaßen herunter:
 11. Bereit zur Installation. Auf "Weiter" klicken. Nun beginnt die Installation, dabei kannst du dich für ein paar Minuten zurücklehnen und dir einen Drink gönnen!
 12. Nach erfolgreicher Installation musst du nur noch das Häkchen bei "WordPress packaged by Bitnami ausführen" setzen und auf "Beenden" drücken.
 13. Jetzt sollte sich automatisch dein Browser öffnen. Falls nicht, gib einfach mal `127.0.0.1` in die Suchleiste ein. Drücke dann auf "Access WordPress".
+14. Die Admin-Oberfläche deiner WordPress-Installation kannst du unter http://http://127.0.0.1/wordpress/wp-login.php aufrufen. Dort musst du dich mit deinem Benutzernamen und deinem Passwort anmelden. Danach kannst du dort die Website designen, doch dazu kommen wir später. **Die erste Lernrunde ist jetzt abgeschlossen und du kannst dir ein paar Snacks & Drinks gönnen oder anderen helfen, die Probleme haben!**
