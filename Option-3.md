@@ -31,3 +31,7 @@ Diesen lädst du folgendermaßen herunter:
 5. Wähle bei der Komponentenauswahl WordPress und PhpMyAdmin aus. Bestätige anschließend mit "Weiter".
 6. Lasse den vor-ausgefüllten Installationspfad so, wie er ist. Erfahrungsgemäß treten beim Ändern von diesem später Probleme auf.
 7. Fülle alle Felder für die Registrierung als Administrator aus. Merke dir dein Passwort oder besser: notiere es irgendwo. **Achtung: Für das Passwort werden komischerweise nur alphanumerische Zeichen akzeptiert!**
+8. Gib deiner Website einen Namen (lass dich nicht davon verwirren, dass dort "Blog" und nicht "Website" steht).
+9. E-Mails muss deine Anwendung nicht verschicken können.
+10. Du willst nicht mehr über Bitnami Cloud Hosting erfahren 😜.
+11. Bereit zur Installation. Auf "Weiter" klicken. Nun beginnt die Installation, dabei kannst du dich für ein paar Minuten zurücklehnen und dir einen Drink gönnen!
