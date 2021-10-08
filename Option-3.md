@@ -1,6 +1,4 @@
-# Option 3
-
-## Übersicht
+# Übersicht
 
 Eigenschaft | Wert
 --- | ---
