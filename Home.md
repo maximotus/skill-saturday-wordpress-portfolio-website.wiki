@@ -65,3 +65,4 @@ Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 * [Yoast SEO](https://de.wordpress.org/plugins/wordpress-seo/)
 * [Tidio Live Chat](https://de.wordpress.org/plugins/tidio-live-chat/)
 * [Google Site Kit (Analytics)](https://de.wordpress.org/plugins/google-site-kit/)
+* [Smash Balloon Social Photo Feed](https://de.wordpress.org/plugins/instagram-feed/)
