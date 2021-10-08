@@ -23,7 +23,7 @@ Es müssen alle Programme des WordPress-Stacks installiert werden, diese sind:
 
 Anweisungen:
 1. Installiere Nginx:
-```
+    ```
 sudo apt-get purge apache 2
 sudo apt-get update
 sudo apt-get upgrade
