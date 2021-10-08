@@ -63,3 +63,5 @@ Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 * [Akismet Anti-Spam](https://de.wordpress.org/plugins/akismet/)
 * [Simple CSS](https://de.wordpress.org/plugins/simple-css/)
 * [Yoast SEO](https://de.wordpress.org/plugins/wordpress-seo/)
+* [Tidio Live Chat](https://de.wordpress.org/plugins/tidio-live-chat/)
+* [Google Site Kit (Analytics)](https://de.wordpress.org/plugins/google-site-kit/)
