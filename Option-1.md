@@ -35,4 +35,4 @@ sudo nano /etc/nginx/sites-enabled/default
 
 listen 42 default_server;
 listen [::]:42 default_server;
-   ```
+    ```
