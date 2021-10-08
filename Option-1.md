@@ -11,3 +11,12 @@ Nachteile | unnötig viel Kontrolle, viel manuelle Arbeit, relativ teuer (bei De
 Empfehlung | Nein
 
 # Anleitungen
+
+Diese Anleitung ist ausschließlich für Ubuntu / Debian (Raspberry OS geht auch!) Systeme.
+
+## Installation auf Server
+
+Es müssen alle Programme des WordPress-Stacks installiert werden, diese sind:
+* Apache oder Nginx
+* MySQL (hier über MariaDB)
+* PHP 8.0
