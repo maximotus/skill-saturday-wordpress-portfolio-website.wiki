@@ -85,3 +85,13 @@ Anweisungen:
     FLUSH PRIVILEGES;
     EXIT;
     ```
+6. Downloade WordPress:
+    ```
+    cd /tmp
+    wget https://wordpress.org/latest.tar.gz
+    tar -xvzf latest.tar.gz
+    sudo mv wordpress /var/www/wordpress
+    
+    sudo chown -R www-data:www-data /var/www/wordpress/
+    sudo chmod -R 755 /var/www/wordpress/
+    ```
