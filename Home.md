@@ -56,18 +56,18 @@ Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 
 Plugin | Funktionalität
 -------- | --------
-[Easy Google Fonts](https://de.wordpress.org/plugins/easy-google-fonts/) | Inhalt
-[Elementor Website Builder](https://de.wordpress.org/plugins/elementor/) | Inhalt
-[Colibri Page Builder](https://de.wordpress.org/plugins/colibri-page-builder/) | Inhalt
-[Smash Balloon Social Photo Feed](https://de.wordpress.org/plugins/instagram-feed/) | Inhalt
-[Forminator](https://de.wordpress.org/plugins/forminator/) | Inhalt
-[Custom 404 error page](https://de.wordpress.org/plugins/custom-404-error-page/) | Inhalt
-[Tidio Live Chat](https://de.wordpress.org/plugins/tidio-live-chat/) | Inhalt
-[Beautiful & Responsive Cookie Consent Banner](https://de.wordpress.org/plugins/beautiful-and-responsive-cookie-consent/) | Inhalt
-[Shortcoder](https://de.wordpress.org/plugins/shortcoder/) | Inhalt
-[Simple CSS](https://de.wordpress.org/plugins/simple-css/)| Inhalt
-[Yoast SEO](https://de.wordpress.org/plugins/wordpress-seo/) | Inhalt
-[Google Site Kit (Analytics)](https://de.wordpress.org/plugins/google-site-kit/) | Inhalt
-[Opt-Out for Google Analytics](https://de.wordpress.org/plugins/google-analytics-opt-out/) | Inhalt
-[Akismet Anti-Spam](https://de.wordpress.org/plugins/akismet/) | Inhalt
-[UpdraftPlus](https://de.wordpress.org/plugins/updraftplus/) | Inhalt
+[Easy Google Fonts](https://de.wordpress.org/plugins/easy-google-fonts/) | Einfache Einbindung schöner Google-Fonts (= Schriftarten). Einfach mal unter https://fonts.google.com/ stöbern.
+[Elementor Website Builder](https://de.wordpress.org/plugins/elementor/) | Baukasten-Tool mit sinnvollen & erweiterten Funktionalitäten, die die Standards von WordPress überbieten. Funktioniert mit eigentlich jedem Theme, außer das Theme selbst bietet einen eigenen Website Builder an (z.B. Colibri, siehe nächste Zeile).
+[Colibri Page Builder](https://de.wordpress.org/plugins/colibri-page-builder/) | Baukasten-Tool mit sinnvollen & erweiterten Funktionalitäten, die die Standards von WordPress überbieten. Nur mit kompatiblen Themes sinnvoll (sonst empfehle ich Elementor).
+[Smash Balloon Social Photo Feed](https://de.wordpress.org/plugins/instagram-feed/) | Einfaches Einbinden von deinem Instagram-Account in die Website.
+[Forminator](https://de.wordpress.org/plugins/forminator/) | Einfaches Erstellen von schicken Kontaktformularen.
+[Custom 404 error page](https://de.wordpress.org/plugins/custom-404-error-page/) | Individuelles Design für deine 404-Seite.
+[Tidio Live Chat](https://de.wordpress.org/plugins/tidio-live-chat/) | Live-Chat System mit App für dein Smartphone.
+[Beautiful & Responsive Cookie Consent Banner](https://de.wordpress.org/plugins/beautiful-and-responsive-cookie-consent/) | Banner für die Information der Besucher über die Benutzung von Cookies auf deiner Website.
+[Shortcoder](https://de.wordpress.org/plugins/shortcoder/) | HTML-Code überall einbinden (so kannst du dich von den Einschränkungen deines Themes sowie von WordPress komplett lösen).
+[Simple CSS](https://de.wordpress.org/plugins/simple-css/)| CSS-Code einbinden (komplette Freiheit in Kombination mit Shortcoder).
+[Yoast SEO](https://de.wordpress.org/plugins/wordpress-seo/) | SEO für deine Website (selbsterklärend, einfach herunterladen und ausprobieren).
+[Google Site Kit (Analytics)](https://de.wordpress.org/plugins/google-site-kit/) | Google Analytics zu deiner Website hinzufügen (Google-Account sowie Analytics-Account benötigt).
+[Opt-Out for Google Analytics](https://de.wordpress.org/plugins/google-analytics-opt-out/) | Opt-Out Popup für deine Besucher, um Google Analytics zu deaktivieren (in Deutschland Pflicht, wenn deine Website Google Analytics nutzt)
+[Akismet Anti-Spam](https://de.wordpress.org/plugins/akismet/) | Spam-Schutz für deine Website.
+[UpdraftPlus](https://de.wordpress.org/plugins/updraftplus/) | Backups für deine Website (zum Herunterladen oder direkt mit einem Cloud-Speicher wie OneDrive verbinden).
