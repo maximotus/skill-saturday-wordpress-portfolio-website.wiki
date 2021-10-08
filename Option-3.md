@@ -9,3 +9,12 @@ Kosten | 0€
 Vorteile | kostenlos
 Nachteile | offline (nur lokal), aufwendige Installation, fehleranfällig
 Empfehlung | Nein
+
+# Anleitungen
+
+## Installation des WordPress-Stacks
+
+### WordPress-Stack
+
+WordPress ist eine Software, die verschiedene Programmiersprachen, weitere Frameworks und Programme benutzt, um zu funktionieren. Diese Menge an zusätzlich benötigten Programmen wird WordPress-Stack bezeichnet. Dieser umfasst:
+* 
