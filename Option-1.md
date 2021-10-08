@@ -81,7 +81,7 @@ Anweisungen:
     sudo mysql -u root -p
     CREATE DATABASE <DATABASE-NAME>;
     CREATE USER '<USER-NAME>'@'localhost' IDENTIFIED BY '<PASSWORD>';
-    GRANT ALL ON wpdb.* TO '<USER-NAME>'@'localhost' WITH GRANT OPTION;
+    GRANT ALL ON <DATABASE-NAME>.* TO '<USER-NAME>'@'localhost' WITH GRANT OPTION;
     FLUSH PRIVILEGES;
     EXIT;
     ```
