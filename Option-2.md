@@ -2,7 +2,7 @@
 
 ## Übersicht
 
- | Spalte 2
+Spaltze 1 | Spalte 2
 -------- | --------
 Zusammensetzung | gemeinsamer Vertrag für Webhosting & Domain
 Anzahl Verträge | 1
