@@ -16,4 +16,4 @@ Hier noch eine Auswahl an speziell für Portfolio-Websites angedachten Themes:
 
 Auch gern einfach mal googlen! Wer sucht, der findet ;) !
 
-**Tipp: Oft wollen gratis Themes Ihre eigene Signatur lizenzbedingt im Footer der Website zeigen. Wenn dich das stört, hast du zwei Möglichkeiten. Erstens, überprüfe vor der Installation, was zu dem Thema in der Theme-Beschreibung und der Lizenz steht. Zweitens, versuche gleich nach der Installation, den Footer anzupassen. Manchmal kann man die Signatur der Theme-Ersteller einfach entfernen.**
+**Tipp: Oft wollen gratis Themes Ihre eigene Signatur lizenzbedingt im Footer der Website zeigen. Wenn dich das stört, hast du zwei Möglichkeiten. Erstens, überprüfe vor der Installation, was zu dem Thema in der Theme-Beschreibung und der Lizenz steht. Zweitens, versuche gleich nach der Installation, den Footer anzupassen. Manchmal kann man die Signatur der Theme-Ersteller einfach entfernen. Wenn das nicht möglich ist, benutze ein anderes Theme (einfach ein anderes installieren und aktivieren).**
