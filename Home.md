@@ -52,18 +52,22 @@ Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 
 ## Auswahl an sinnvollen Plugins für eine Portfolio-Website
 
-* [Custom 404 error page](https://de.wordpress.org/plugins/custom-404-error-page/)
-* [Easy Google Fonts](https://de.wordpress.org/plugins/easy-google-fonts/)
-* [Beautiful & Responsive Cookie Consent Banner](https://de.wordpress.org/plugins/beautiful-and-responsive-cookie-consent/)
-* [Elementor Website Builder](https://de.wordpress.org/plugins/elementor/)
-* [Colibri Page Builder](https://de.wordpress.org/plugins/colibri-page-builder/)
-* [Forminator](https://de.wordpress.org/plugins/forminator/)
-* [Shortcoder](https://de.wordpress.org/plugins/shortcoder/)
-* [UpdraftPlus](https://de.wordpress.org/plugins/updraftplus/)
-* [Akismet Anti-Spam](https://de.wordpress.org/plugins/akismet/)
-* [Simple CSS](https://de.wordpress.org/plugins/simple-css/)
-* [Yoast SEO](https://de.wordpress.org/plugins/wordpress-seo/)
-* [Tidio Live Chat](https://de.wordpress.org/plugins/tidio-live-chat/)
-* [Google Site Kit (Analytics)](https://de.wordpress.org/plugins/google-site-kit/)
-* [Smash Balloon Social Photo Feed](https://de.wordpress.org/plugins/instagram-feed/)
-* [Opt-Out for Google Analytics](https://de.wordpress.org/plugins/google-analytics-opt-out/)
+**Auch hier gilt: Wenn du dir eine bestimmte Funktionalität wünscht, die in der Tabelle noch nicht gelistet ist, einfach mal googlen! Komm bei Fragen auch gerne auf mich zu.**
+
+Plugin | Funktionalität
+-------- | --------
+[Easy Google Fonts](https://de.wordpress.org/plugins/easy-google-fonts/) | Inhalt
+[Elementor Website Builder](https://de.wordpress.org/plugins/elementor/) | Inhalt
+[Colibri Page Builder](https://de.wordpress.org/plugins/colibri-page-builder/) | Inhalt
+[Smash Balloon Social Photo Feed](https://de.wordpress.org/plugins/instagram-feed/) | Inhalt
+[Forminator](https://de.wordpress.org/plugins/forminator/) | Inhalt
+[Custom 404 error page](https://de.wordpress.org/plugins/custom-404-error-page/) | Inhalt
+[Tidio Live Chat](https://de.wordpress.org/plugins/tidio-live-chat/) | Inhalt
+[Beautiful & Responsive Cookie Consent Banner](https://de.wordpress.org/plugins/beautiful-and-responsive-cookie-consent/) | Inhalt
+[Shortcoder](https://de.wordpress.org/plugins/shortcoder/) | Inhalt
+[Simple CSS](https://de.wordpress.org/plugins/simple-css/)| Inhalt
+[Yoast SEO](https://de.wordpress.org/plugins/wordpress-seo/) | Inhalt
+[Google Site Kit (Analytics)](https://de.wordpress.org/plugins/google-site-kit/) | Inhalt
+[Opt-Out for Google Analytics](https://de.wordpress.org/plugins/google-analytics-opt-out/) | Inhalt
+[Akismet Anti-Spam](https://de.wordpress.org/plugins/akismet/) | Inhalt
+[UpdraftPlus](https://de.wordpress.org/plugins/updraftplus/) | Inhalt
