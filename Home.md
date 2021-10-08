@@ -33,6 +33,8 @@ Auch gern einfach mal googlen! Wer sucht, der findet!
 
 # WordPress-Plugins
 
+## Warum Plugins?
+
 Plugins sind das mächtigste Werkzeug in WordPress. Die Grundidee von WordPress basiert auf der Extensibilität der Open Source Software. Im Prinzip kann jeder ein Plugin für WordPress programmieren und dieses unter https://de.wordpress.org/plugins/ veröffentlichen (sofern es nicht gegen die Community-Richtlinien verstößt).
 
 Du hast das große Glück, dass WordPress bereits der etablierte Standard im World Wide Web für die Erstellung von Websites ist. Deswegen musst du für deine Portfolio-Website keine extra Plugins programmieren. Schlichtweg gibt es für jede Funktion, die du für deine Website benötigst bereits ein Plugin, das irgendein anderer Mensch oder eine andere Organisation für alle bereitstellt. Ziemlich cool, oder?
@@ -48,4 +50,6 @@ Du hast das große Glück, dass WordPress bereits der etablierte Standard im Wor
 
 Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 
+## Auswahl an sinnvollen Plugins für eine Portfolio-Website
 
+* 
