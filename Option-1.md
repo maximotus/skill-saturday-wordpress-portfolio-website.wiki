@@ -128,3 +128,8 @@ Anweisungen:
     sudo ln -s /etc/nginx/sites-available/wordpress.conf /etc/nginx/sites-enabled/
     sudo systemctl restart nginx.service
     ```
+
+# Weitere Quellen
+* https://dev.to/on_stash/configure-nginx-to-host-multiple-subdomains-2g0b
+* https://kinsta.com/de/blog/wp-config-php/
+* https://linoxide.com/install-multiple-wordpress-nginx-ubuntu/
