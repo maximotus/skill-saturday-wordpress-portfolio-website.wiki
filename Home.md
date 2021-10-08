@@ -71,3 +71,10 @@ Plugin | Funktionalität
 [Opt-Out for Google Analytics](https://de.wordpress.org/plugins/google-analytics-opt-out/) | Opt-Out Popup für deine Besucher, um Google Analytics zu deaktivieren (in Deutschland Pflicht, wenn deine Website Google Analytics nutzt)
 [Akismet Anti-Spam](https://de.wordpress.org/plugins/akismet/) | Spam-Schutz für deine Website.
 [UpdraftPlus](https://de.wordpress.org/plugins/updraftplus/) | Backups für deine Website (zum Herunterladen oder direkt mit einem Cloud-Speicher wie OneDrive verbinden).
+
+# Impressum & Datenschutz
+
+Wenn du dich für ein Theme entschieden und alle deine benötigten Plugins heruntergeladen hast, solltest du zeitnah dein Impressum sowie deine Datenschutzerklärung erstellen und auf der Website als eigene Seiten veröffentlichen. Nutze dafür ganz einfach die Generatoren von eRecht24:
+
+* https://www.e-recht24.de/impressum-generator.html
+* https://www.e-recht24.de/muster-datenschutzerklaerung.html
