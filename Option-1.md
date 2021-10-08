@@ -22,7 +22,8 @@ Es müssen alle Programme des WordPress-Stacks installiert werden, diese sind:
 * PHP 8.0
 
 Anweisungen:
-1. Installiere Nginx:```
+1. Installiere Nginx:
+```
 sudo apt-get purge apache 2
 sudo apt-get update
 sudo apt-get upgrade
