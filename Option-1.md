@@ -50,3 +50,16 @@ Anweisungen:
     
     sudo mysql -u root -p
     ```
+3. Installiere PHP 8.0:
+    ```
+    sudo apt install apt-transport-https lsb-release ca-certificates wget -y
+    sudo wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg 
+    sudo sh -c 'echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" > /etc/apt/sources.list.d/php.list'
+    sudo apt update
+    
+    sudo apt install php8.0-fpm php8.0-common php8.0-mysql php8.0-gmp php8.0-curl php8.0-intl php8.0-mbstring php8.0-xmlrpc php8.0-gd php8.0-xml php8.0-cli php8.0-zip
+    
+    sudo systemctl stop php8.0-fpm
+    sudo systemctl start php8.0-fpm
+    sudo systemctl enable php8.0-fpm
+    ```
