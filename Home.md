@@ -5,11 +5,11 @@ Welcome to the skill-saturday-wordpress-portfolio-website wiki!
 Anfang | Ende | Beschreibung
 -------- | -------- | --------
 14:00 | 14:30 | Meetup + Drinks
-14:30 | 16:00 | 1. Lernrunde
+14:30 | 16:00 | **1. Lernrunde**
 16:00 | 16:30 | Pause + Snacks
-16:30 | 18:00 | 2. Lernrunde
+16:30 | 18:00 | **2. Lernrunde**
 18:00 | 19:00 | Pause + Pizza
-19:00 | 20:30 | 3. Lernrunde
+19:00 | 20:30 | **3. Lernrunde**
 20:30 | 22:00 | Drink & Party
 22:00 |       | Rave, Tickets [hier](https://www.tatortkollektiv.rip/) bestellen!
 
