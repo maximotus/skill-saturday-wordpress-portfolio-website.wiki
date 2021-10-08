@@ -16,7 +16,7 @@ Empfehlung | Nein
 
 ### WordPress-Stack
 
-WordPress ist eine Software, die verschiedene Programmiersprachen, weitere Frameworks und Programme benutzt, um zu funktionieren. Diese Menge an zusätzlich benötigten Programmen wird WordPress-Stack (auch **AMP**-Stack genannt) bezeichnet. Dieser umfasst:
-* **A**pache oder Nginx (Web-Server)
+WordPress ist eine Software, die verschiedene Programmiersprachen, weitere Frameworks und Programme benutzt, um zu funktionieren. Diese Menge an zusätzlich benötigten Programmen wird WordPress-Stack (auch **AMP**-Stack oder **NMP**-Stack genannt) bezeichnet. Dieser umfasst:
+* **A**pache oder **N**ginx (Web-Server)
 * **M**ySQL (Datenbank)
 * **P**HP (Open Source Skriptsprache)
