@@ -43,6 +43,7 @@ Plugins sind das mächtigste Werkzeug in WordPress. Die Grundidee von WordPress 
 > Mehr als 500 Websites werden jeden Tag mit WordPress erstellt, während nur 60-80 pro Tag auf Plattformen wie Shopify und Squarespace erstellt werden.
 > Das WordPress Plugin Directory enthält über 55.000 Plugins.
 > WooCommerce betreibt 22% der 1 Million besten E-Commerce-Seiten der Welt.
+
 Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 
 
