@@ -52,4 +52,10 @@ Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 
 ## Auswahl an sinnvollen Plugins für eine Portfolio-Website
 
-* 
+* [Custom 404 error page](https://de.wordpress.org/plugins/custom-404-error-page/)
+* [Easy Google Fonts](https://de.wordpress.org/plugins/easy-google-fonts/)
+* [Beautiful & Responsive Cookie Consent Banner](https://de.wordpress.org/plugins/beautiful-and-responsive-cookie-consent/)
+* [Elementor Website Builder](https://de.wordpress.org/plugins/elementor/)
+* [Forminator](https://de.wordpress.org/plugins/forminator/)
+* [Shortcoder](https://de.wordpress.org/plugins/shortcoder/)
+* [UpdraftPlus](https://de.wordpress.org/plugins/updraftplus/)
