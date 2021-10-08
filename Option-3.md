@@ -37,3 +37,4 @@ Diesen lädst du folgendermaßen herunter:
 9. E-Mails muss deine Anwendung nicht verschicken können.
 10. Du willst nicht mehr über Bitnami Cloud Hosting erfahren 😜.
 11. Bereit zur Installation. Auf "Weiter" klicken. Nun beginnt die Installation, dabei kannst du dich für ein paar Minuten zurücklehnen und dir einen Drink gönnen!
+12. Nach erfolgreicher Installation musst du nur noch das Häkchen bei "WordPress packaged by Bitnami ausführen" setzen und auf "Beenden" drücken.
