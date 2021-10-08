@@ -20,3 +20,14 @@ WordPress ist eine Software, die verschiedene Programmiersprachen, weitere Frame
 * **A**pache oder **N**ginx (Web-Server)
 * **M**ySQL (Datenbank)
 * **P**HP (Open Source Skriptsprache)
+
+[Bitnami](https://bitnami.com/stack/wordpress/installer) ist eine Anwendung, die alle benötigten Komponenten beinhaltet. Quasi eine 1-Klick Installation des WordPress-Stacks.
+
+Diesen lädst du folgendermaßen herunter:
+1. Navigiere zu [Bitnami](https://bitnami.com/stack/wordpress/installer) mit deinem Browser und lade dort die Version für dein Betriebssystem herunter.
+2. Wähle die Installationssprache aus.
+3. Falls eine Antivirus-Warnung kommt, bestätige diese mit "Ja".
+4. Nun sollte sich das Dialogfenster fürs Setup öffnen. Drücke dort auf "Weiter".
+5. Wähle bei der Komponentenauswahl WordPress und PhpMyAdmin aus. Bestätige anschließend mit "Weiter".
+6. Lasse den vor-ausgefüllten Installationspfad so, wie er ist. Erfahrungsgemäß treten beim Ändern von diesem später Probleme auf.
+7. Fülle alle Felder für die Registrierung als Administrator aus. Merke dir dein Passwort oder besser: notiere es irgendwo. **Achtung: Für das Passwort werden komischerweise nur alphanumerische Zeichen akzeptiert!**
