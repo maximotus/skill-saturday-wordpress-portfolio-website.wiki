@@ -2,8 +2,6 @@
 
 ## Übersicht
 
-Spaltze 1 | Spalte 2
--------- | --------
 Zusammensetzung | gemeinsamer Vertrag für Webhosting & Domain
 Anzahl Verträge | 1
 Vertragsart | Webhosting (inklusive kostenlose Domain)
