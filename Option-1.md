@@ -99,11 +99,11 @@ Anweisungen:
     ```
     sudo nano /etc/nginx/sites-available/wordpress.conf
     ```
-    Kopiere folgendes in die neue Datei:
+    Kopiere folgendes in die neue Datei und denk daran, die richtigen Ports einzugeben:
     ```
     server {
-        listen 80;
-        listen [::]:80;
+        listen <PORT>;
+        listen [::]:<PORT>;
         root /var/www/wordpress;
         index  index.php index.html index.htm;
         server_name  example.com www.example.com;
@@ -122,3 +122,4 @@ Anweisungen:
         }
     }
     ```
+    Durch mehrere solcher Dateien, z.B. `wordpress1.conf`, `wordpress2.conf`, ..., `wordpressN.conf`, können ganz einfach mehrere WordPress Instanzen über verschiedene Ports konfiguriert werden. Dafür muss dann selbstverständlich `root /var/www/wordpress1;` usw. angepasst werden.
