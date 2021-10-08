@@ -21,6 +21,8 @@ WordPress ist eine Software, die verschiedene Programmiersprachen, weitere Frame
 * **M**ySQL (Datenbank)
 * **P**HP (Open Source Skriptsprache)
 
+### Bitnami
+
 [Bitnami](https://bitnami.com/stack/wordpress/installer) ist eine Anwendung, die alle benötigten Komponenten beinhaltet. Quasi eine 1-Klick Installation des WordPress-Stacks.
 
 Diesen lädst du folgendermaßen herunter:
