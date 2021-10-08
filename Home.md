@@ -38,11 +38,11 @@ Plugins sind das mächtigste Werkzeug in WordPress. Die Grundidee von WordPress 
 > WordPress Statistik 2020 (nur die Besten)
 > WordPress ist das weltweit beliebteste Content Management System, das 34% aller Websites im Internet betreibt. Und dazu kommt noch:
 > 
-> WordPress hat einen Marktanteil von 60,8% im CMS-Markt.
-> WordPress versorgt 14,7% der weltweit führenden Websites.
-> Mehr als 500 Websites werden jeden Tag mit WordPress erstellt, während nur 60-80 pro Tag auf Plattformen wie Shopify und Squarespace erstellt werden.
-> Das WordPress Plugin Directory enthält über 55.000 Plugins.
-> WooCommerce betreibt 22% der 1 Million besten E-Commerce-Seiten der Welt.
+> - WordPress hat einen Marktanteil von 60,8% im CMS-Markt.
+> - WordPress versorgt 14,7% der weltweit führenden Websites.
+> - Mehr als 500 Websites werden jeden Tag mit WordPress erstellt, während nur 60-80 pro Tag auf Plattformen wie Shopify und Squarespace erstellt werden.
+> - Das WordPress Plugin Directory enthält über 55.000 Plugins.
+> - WooCommerce betreibt 22% der 1 Million besten E-Commerce-Seiten der Welt.
 
 Quelle: https://kinsta.com/de/blog/wordpress-statistiken/
 
