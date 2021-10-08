@@ -1,6 +1,4 @@
-# Option 2
-
-## Übersicht
+# Übersicht
 
 Eigenschaft | Wert
 --- | ---
@@ -12,9 +10,9 @@ Vorteile | viel Kontrolle, gute Preis-Leistung, wenig manuelle Arbeit
 Nachteile | keine volle Kontrolle über den Server
 Empfehlung | Ja
 
-## Anleitungen
+# Anleitungen
 
-### Domain & Webhosting
+## Domain & Webhosting
 
 1. Navigiere zum [Webhosting 1000 SE Tarif von netcup für 1,99€ / Monat](https://www.netcup.de/bestellen/produkt.php?produkt=2227).
 2. Klicke auf "In den Warenkorb" (mittig). ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-2.png)
@@ -36,7 +34,7 @@ Empfehlung | Ja
 16. Nun kannst du, sofern noch Zeit übrig ist, das CPP etwas auskundschaften.
 17. In den nächsten Minuten bis Stunden solltest du außerdem noch eine E-Mail mit der Bestätigung von der erfolgreichen Domainregistrierung sowie eine E-Mail mit der Bestätigung der Verknüpfung von der Domain mit dem Webhosting erhalten.
 
-### WordPress Installation
+## WordPress Installation
 
 1. Navigiere im CPP zum Menüpunkt "Produkte". <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-1.png)
 2. Navigiere bei den Produkten zur Übersicht von deinem Webhosting (sollte das einzige Element in den Ergebnissen sein), dort zu den "Plesk Panel-Links" und klicke auf den Button "Anwendungen". Nun sollte sich ein neuer Tab mit dem Control Panel für dein Webhosting öffnen. ![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-2.png)
@@ -56,7 +54,7 @@ Empfehlung | Ja
 7. Nun kannst du im Browser deine erstellte Domain eingeben und landest auf der initialen (unbearbeiteten) WordPress-Seite. Wow! Jetzt musst du eigentlich nur noch kreativ sein und deine Website gestalten! <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-wp-7.png) <br/>
 8. Die Admin-Oberfläche deiner WordPress-Installation kannst du unter `http://<DEINE-DOMAIN>/wp-login.php` aufrufen. Dort musst du dich mit deinem Benutzernamen und deinem Passwort anmelden. Danach kannst du dort die Website designen, doch dazu kommen wir später. **Die erste Lernrunde ist jetzt abgeschlossen und du kannst dir ein paar Snacks & Drinks gönnen oder anderen helfen, die Probleme haben!**
 
-### SSL-Zertifikat / HTTPS
+## SSL-Zertifikat / HTTPS
 
 1. Navigiere im Control Panel Webhosting zu WordPress und dort unter "Status" zu SSL/TLS. Klicke dort auf "Kein Zertifikat". <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-ssl-1.png)
 2. Es öffnet sich ein Info-Fenster, wo du als nächstes auf SSL/TLS-Zertifikat abrufen drücken musst. <br/>![](https://github.com/maximotus/skill-saturday-wordpress-portfolio-website/blob/main/assets/option-2-ssl-2.png)
