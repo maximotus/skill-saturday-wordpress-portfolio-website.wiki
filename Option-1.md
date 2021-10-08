@@ -10,6 +10,18 @@ Vorteile | volle Kontrolle, vielseitig nutzbar
 Nachteile | unnötig viel Kontrolle, viel manuelle Arbeit, relativ teuer (bei Deployment in die Cloud)
 Empfehlung | Nein
 
+# Aufgesetzte WordPress-Instanzen
+
+Max:
+* http://192.168.178.33:3003/ wpdbuser3
+* http://192.168.178.33:3004/ wpdbuser4
+* http://192.168.178.33:3005/ wpdbuser5
+* http://192.168.178.33:3006/ wpdbuser6
+* http://192.168.178.33:3007/ wpdbuser7
+* http://192.168.178.33:3008/ wpdbuser8
+* http://192.168.178.33:3009/ wpdbuser9
+* http://192.168.178.33:3010/ wpdbuser10
+
 # Anleitung
 
 Diese Anleitung ist ausschließlich für Ubuntu / Debian (Raspberry OS geht auch!) Systeme.
