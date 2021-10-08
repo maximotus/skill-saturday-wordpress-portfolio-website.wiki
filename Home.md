@@ -11,7 +11,7 @@ Anfang | Ende | Beschreibung
 18:00 | 19:00 | Pause + Pizza
 19:00 | 20:30 | 3. Lernrunde
 20:30 | 22:00 | Drink & Party
-22:00 | -     | Rave, Tickets [hier](https://www.tatortkollektiv.rip/) bestellen!
+22:00 |       | Rave, Tickets [hier](https://www.tatortkollektiv.rip/) bestellen!
 
 # WordPress Themes für Portfolio-Websites
 
