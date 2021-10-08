@@ -71,6 +71,8 @@ Plugin | Funktionalität
 [Opt-Out for Google Analytics](https://de.wordpress.org/plugins/google-analytics-opt-out/) | Opt-Out Popup für deine Besucher, um Google Analytics zu deaktivieren (in Deutschland Pflicht, wenn deine Website Google Analytics nutzt)
 [Akismet Anti-Spam](https://de.wordpress.org/plugins/akismet/) | Spam-Schutz für deine Website.
 [UpdraftPlus](https://de.wordpress.org/plugins/updraftplus/) | Backups für deine Website (zum Herunterladen oder direkt mit einem Cloud-Speicher wie OneDrive verbinden).
+[SKT Skill Bar](https://de.wordpress.org/plugins/skt-skill-bar/) | Skill Bar (in Prozent) für deine Skills.
+[Timeline Express](https://de.wordpress.org/plugins/timeline-express/) | Timeline, z.B. sinnvoll für deinen Bildungsweg oder deine Projekte.
 
 # Impressum & Datenschutz
 
