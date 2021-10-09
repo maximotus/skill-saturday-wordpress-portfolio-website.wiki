@@ -26,9 +26,13 @@ Max:
 
 Thomas:
 * http://thomasraspberry:8001
-* http://thomasraspberry:8001
-* http://thomasraspberry:8001
-* http://thomasraspberry:8001
+* http://thomasraspberry:8002
+* http://thomasraspberry:8003
+* http://thomasraspberry:8004
+* http://thomasraspberry:8005
+* http://thomasraspberry:8006
+* http://thomasraspberry:8007
+* http://thomasraspberry:8008
 
 # Anleitung
 
