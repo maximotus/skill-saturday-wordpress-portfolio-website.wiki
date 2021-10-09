@@ -24,6 +24,12 @@ Max:
 * http://192.168.178.33:3009/ wpdbuser9
 * http://192.168.178.33:3010/ wpdbuser10
 
+Thomas:
+* http://thomasraspberry:8001
+* http://thomasraspberry:8001
+* http://thomasraspberry:8001
+* http://thomasraspberry:8001
+
 # Anleitung
 
 Diese Anleitung ist ausschließlich für Ubuntu / Debian (Raspberry OS geht auch!) Systeme.
